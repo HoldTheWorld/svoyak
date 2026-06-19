@@ -1,0 +1,39 @@
+{
+  "id": "дела-пивные-раунд2",
+  "format": "image-image",
+  "type": "image",
+  "title": "Дела пивные 2",
+  "description": "Угадай бренд пива по части логотипа",
+  "questions": [
+    {
+      "id": 1006,
+      "value": 100,
+      "question_image": "images/6-вопрос.png",
+      "answer_image": "images/6-ответ.png"
+    },
+    {
+      "id": 1007,
+      "value": 200,
+      "question_image": "images/7-вопрос.png",
+      "answer_image": "images/7-ответ.png"
+    },
+    {
+      "id": 1008,
+      "value": 500,
+      "question_image": "images/8-вопрос.png",
+      "answer_image": "images/8-ответ.png"
+    },
+    {
+      "id": 1009,
+      "value": 800,
+      "question_image": "images/9-вопрос.png",
+      "answer_image": "images/9-ответ.png"
+    },
+    {
+      "id": 1010,
+      "value": 1000,
+      "question_image": "images/10-вопрос.png",
+      "answer_image": "images/10-ответ.png"
+    }
+  ]
+}

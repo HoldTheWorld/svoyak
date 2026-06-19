@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "format": "image-text-from-name",
+  "type": "image",
+  "title": "Как докторская колбаса",
+  "description": "Назовите вид колбасы",
+  "questions": [
+    {
+      "id": 101,
+      "value": 100,
+      "question_image": "images/01-любительская.png",
+      "answer": "любительская"
+    },
+    {
+      "id": 102,
+      "value": 200,
+      "question_image": "images/02-Брауншвейгская.jpg",
+      "answer": "Брауншвейгская"
+    },
+    {
+      "id": 103,
+      "value": 500,
+      "question_image": "images/03-мортаделла.png",
+      "answer": "мортаделла"
+    },
+    {
+      "id": 104,
+      "value": 800,
+      "question_image": "images/04-сервелат.png",
+      "answer": "сервелат"
+    },
+    {
+      "id": 105,
+      "value": 1000,
+      "question_image": "images/05-чоризо.png",
+      "answer": "чоризо"
+    }
+  ]
+}

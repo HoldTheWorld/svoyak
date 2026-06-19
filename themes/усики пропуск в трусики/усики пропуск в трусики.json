@@ -1,0 +1,45 @@
+{
+  "id": 1,
+  "format": "image-image",
+  "type": "image",
+  "title": "Усики пропуск в трусики",
+  "description": "Угадайте по чьи усики",
+  "questions": [
+    {
+      "id": 101,
+      "value": 100,
+      "question_image": "images/01-вопрос.jpeg",
+      "answer_image": "images/01-ответ.jpeg"
+    },
+    {
+      "id": 102,
+      "value": 200,
+      "question_image": "images/02-вопрос.jpeg",
+      "answer_image": "images/02-ответ.jpeg"
+    },
+    {
+      "id": 103,
+      "value": 500,
+      "question_image": "images/03-вопрос.jpeg",
+      "answer_image": "images/03-ответ.jpg"
+    },
+    {
+      "id": 104,
+      "value": 800,
+      "question_image": "images/04-вопрос.jpeg",
+      "answer_image": "images/04-ответ.jpg"
+    },
+    {
+      "id": 105,
+      "value": 900,
+      "question_image": "images/05-вопрос.png",
+      "answer_image": "images/05-ответ.PNG"
+    },
+    {
+      "id": 106,
+      "value": 1000,
+      "question_image": "images/06-вопрос.jpeg",
+      "answer_image": "images/06-ответ.jpg"
+    }
+  ]
+}

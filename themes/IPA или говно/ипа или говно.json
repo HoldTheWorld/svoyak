@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "format": "image-image",
+  "type": "image",
+  "title": "IPA или говно",
+  "description": "Человек пробует Ипу или что-то другое?",
+  "questions": [
+    {
+      "id": 101,
+      "value": 100,
+      "question_image": "images/01-вопрос-ипа.jpg",
+      "answer_image": "images/01-ответ-ипа.jpg"
+    },
+    {
+      "id": 102,
+      "value": 200,
+      "question_image": "images/02-вопрос.jpg",
+      "answer_image": "images/02-ответ-кумыс.jpg"
+    },
+    {
+      "id": 103,
+      "value": 500,
+      "question_image": "images/03-вопрос.jpg",
+      "answer_image": "images/03-ответ-вода с лимоном.jpg"
+    },
+    {
+      "id": 104,
+      "value": 800,
+      "question_image": "images/04-вопрос.jpg",
+      "answer_image": "images/04-ответ-ипа.jpg"
+    },
+    {
+      "id": 105,
+      "value": 1000,
+      "question_image": "images/05-вопрос.jpg",
+      "answer_image": "images/05-ответ-ипа.jpg"
+    }
+  ]
+}

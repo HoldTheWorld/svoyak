@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "format": "image-text-from-name",
+  "type": "image",
+  "title": "Группа",
+  "description": "Угадайте музыкальную группу по картинке",
+  "questions": [
+    {
+      "id": 101,
+      "value": 100,
+      "question_image": "images/01-Три дня дождя.jpg",
+      "answer": "Три дня дождя"
+    },
+    {
+      "id": 102,
+      "value": 200,
+      "question_image": "images/02-кино.jpg",
+      "answer": "кино"
+    },
+    {
+      "id": 103,
+      "value": 500,
+      "question_image": "images/03-серебро.jpg",
+      "answer": "серебро"
+    },
+    {
+      "id": 104,
+      "value": 800,
+      "question_image": "images/05-алиса.jpg",
+      "answer": "алиса"
+    },
+    {
+      "id": 105,
+      "value": 1000,
+      "question_image": "images/06-би-2.jpg",
+      "answer": "би-2"
+    }
+  ]
+}

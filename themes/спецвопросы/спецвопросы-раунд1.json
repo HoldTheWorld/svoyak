@@ -1,0 +1,67 @@
+{
+  "id": "specials-round-1",
+  "format": "text-text",
+  "title": "Уловки",
+  "description": "Спецвопросы раунда — отдельная строка сетки",
+  "questions": [
+    {
+      "id": 1,
+      "value": 100,
+      "special": "cat-in-bag"
+    },
+    {
+      "id": 2,
+      "value": 200,
+      "special": "cat-in-bag"
+    },
+    {
+      "id": 3,
+      "value": 300,
+      "special": "modifier-free-500",
+      "question": "",
+      "answer": ""
+    },
+    {
+      "id": 4,
+      "value": 400,
+      "special": "modifier-free-500",
+      "question": "",
+      "answer": ""
+    },
+    {
+      "id": 5,
+      "value": 500,
+      "special": "modifier-minus-600",
+      "question": "",
+      "answer": ""
+    },
+    {
+      "id": 6,
+      "value": 600,
+      "special": "modifier-minus-600",
+      "question": "",
+      "answer": ""
+    },
+    {
+      "id": 7,
+      "value": 700,
+      "special": "modifier-minus-600",
+      "question": "",
+      "answer": ""
+    },
+    {
+      "id": 8,
+      "value": 800,
+      "special": "modifier-invert-sign",
+      "question": "",
+      "answer": ""
+    },
+    {
+      "id": 9,
+      "value": 900,
+      "special": "modifier-invert-sign",
+      "question": "",
+      "answer": ""
+    }
+  ]
+}

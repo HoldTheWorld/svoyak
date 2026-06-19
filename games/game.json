@@ -1,0 +1,8 @@
+{
+  "title": "Игра SVO",
+  "rounds": [
+    "round-1.json",
+    "round-2.json"
+  ],
+  "finalPackFile": "themes/финальный раунд/финал.json"
+}

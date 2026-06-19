@@ -1,0 +1,51 @@
+{
+  "id": 1,
+  "format": "image-text-from-name",
+  "type": "image",
+  "title": "Шлакоблокунь и его друзья 2",
+  "description": "Это что за покемон?",
+  "questions": [
+    {
+      "id": 108,
+      "value": 100,
+      "question_image": "images/08-коньчайка.png",
+      "answer": "коньчайка"
+    },
+    {
+      "id": 109,
+      "value": 200,
+      "question_image": "images/09-кукаректор.png",
+      "answer": "кукаректор"
+    },
+    {
+      "id": 110,
+      "value": 300,
+      "question_image": "images/10-колени.png",
+      "answer": "колени"
+    },
+    {
+      "id": 111,
+      "value": 500,
+      "question_image": "images/11-оумайский жук.png",
+      "answer": "оумайский жук"
+    },
+    {
+      "id": 112,
+      "value": 700,
+      "question_image": "images/12-чеченьки.png",
+      "answer": "чеченьки"
+    },
+    {
+      "id": 113,
+      "value": 800,
+      "question_image": "images/13-петушило.png",
+      "answer": "петушило"
+    },
+    {
+      "id": 114,
+      "value": 1000,
+      "question_image": "images/14-воланус.jpg",
+      "answer": "воланус"
+    }
+  ]
+}

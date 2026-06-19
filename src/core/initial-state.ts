@@ -1,0 +1,35 @@
+import type { GameState } from "./types";
+
+export function createInitialState(): GameState {
+  return {
+    phase: "setup",
+    gameMode: "classic",
+    totalRegularRounds: 1,
+    currentRegularRound: 1,
+    regularPackFile: null,
+    regularPackFiles: [],
+    roundFiles: [],
+    finalPackFile: null,
+    questionTimerSeconds: 10,
+    finalTimerSeconds: 37,
+    gridColumnCount: 5,
+    columnValues: [],
+    players: [],
+    currentPickerId: null,
+    questionPickerId: null,
+    grid: [],
+    themes: [],
+    activeQuestion: null,
+    questionVisibleToPlayers: false,
+    answerVisibleToPlayers: false,
+    timer: null,
+    scoringPoints: 0,
+    selectedAnswerPlayerId: null,
+    specialPercent: 0,
+    skipFinal: false,
+    testMode: false,
+    testModeLimit: 3,
+    final: null,
+    lastMessage: null,
+  };
+}

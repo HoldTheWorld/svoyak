@@ -1,0 +1,93 @@
+{
+  "id": 1,
+  "format": "image-text-from-name",
+  "type": "image",
+  "title": "Шлакоблокунь и его друзья",
+  "description": "Это что за покемон?",
+  "questions": [
+    {
+      "id": 101,
+      "value": 100,
+      "question_image": "images/01-ковёрш.png",
+      "answer": "ковёрш"
+    },
+    {
+      "id": 102,
+      "value": 100,
+      "question_image": "images/02-блохакер.png",
+      "answer": "блохакер"
+    },
+    {
+      "id": 103,
+      "value": 200,
+      "question_image": "images/03-дранокиа.png",
+      "answer": "дранокиа"
+    },
+    {
+      "id": 104,
+      "value": 200,
+      "question_image": "images/04-тюлежка.png",
+      "answer": "тюлежка"
+    },
+    {
+      "id": 105,
+      "value": 300,
+      "question_image": "images/05-свинота.png",
+      "answer": "свинота"
+    },
+    {
+      "id": 106,
+      "value": 300,
+      "question_image": "images/06-тампони.png",
+      "answer": "тампони"
+    },
+    {
+      "id": 107,
+      "value": 400,
+      "question_image": "images/07-петушарик.png",
+      "answer": "петушарик"
+    },
+    {
+      "id": 108,
+      "value": 400,
+      "question_image": "images/08-коньчайка.png",
+      "answer": "коньчайка"
+    },
+    {
+      "id": 109,
+      "value": 600,
+      "question_image": "images/09-кукаректор.png",
+      "answer": "кукаректор"
+    },
+    {
+      "id": 110,
+      "value": 600,
+      "question_image": "images/10-колени.png",
+      "answer": "колени"
+    },
+    {
+      "id": 111,
+      "value": 1000,
+      "question_image": "images/11-оумайский жук.png",
+      "answer": "оумайский жук"
+    },
+    {
+      "id": 112,
+      "value": 1000,
+      "question_image": "images/12-чеченьки.png",
+      "answer": "чеченьки"
+    },
+    {
+      "id": 113,
+      "value": 1000,
+      "question_image": "images/13-петушило.png",
+      "answer": "петушило"
+    },
+    {
+      "id": 114,
+      "value": 1000,
+      "question_image": "images/14-воланус.jpg",
+      "answer": "воланус"
+    }
+  ]
+}

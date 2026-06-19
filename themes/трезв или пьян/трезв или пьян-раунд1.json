@@ -1,0 +1,57 @@
+{
+  "id": 1,
+  "format": "image-image",
+  "type": "image",
+  "title": "Трезв или пьян",
+  "description": "Определите по картинке — человек трезвый или пьяный",
+  "questions": [
+    {
+      "id": 101,
+      "value": 100,
+      "question_image": "images/1-трезв-вопрос.jpeg",
+      "answer_image": "images/1-трезв-ответ.jpg"
+    },
+    {
+      "id": 102,
+      "value": 200,
+      "question_image": "images/2-пьян-вопрос.jpeg",
+      "answer_image": "images/2-пьян-ответ.jpg"
+    },
+    {
+      "id": 103,
+      "value": 300,
+      "question_image": "images/3-трезв-вопрос.jpeg",
+      "answer_image": "images/3-трезв-ответ.jpg"
+    },
+    {
+      "id": 104,
+      "value": 400,
+      "question_image": "images/4-пьян-вопрос.jpeg",
+      "answer_image": "images/4-пьян-ответ.jpg"
+    },
+    {
+      "id": 105,
+      "value": 500,
+      "question_image": "images/5-трезв-вопрос.jpeg",
+      "answer_image": "images/5-трезв-ответ.jpg"
+    },
+    {
+      "id": 106,
+      "value": 600,
+      "question_image": "images/6-пьян-вопрос.jpeg",
+      "answer_image": "images/6-пьян-ответ.jpg"
+    },
+    {
+      "id": 107,
+      "value": 800,
+      "question_image": "images/7-трезв-вопрос.jpeg",
+      "answer_image": "images/7-трезв-ответ.jpg"
+    },
+    {
+      "id": 108,
+      "value": 1000,
+      "question_image": "images/8-трезв-вопрос.jpeg",
+      "answer_image": "images/8-трезв-ответ.jpg"
+    }
+  ]
+}
